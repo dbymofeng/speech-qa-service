@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+pyttsx3
+whisper
+pydantic
+python-multipart
+aiofiles
